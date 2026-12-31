@@ -1,0 +1,26 @@
+# ====================================================================
+# Automation_EgramSwaraj — Master Requirements
+# ====================================================================
+# Flexible requirements configuration to support most Python versions.
+# Install via: pip install -r requirements.txt
+
+# --- HTTP / Scraping ---
+requests>=2.20.0
+beautifulsoup4>=4.9.0
+
+# --- Database ---
+mysql-connector-python>=8.0.0
+
+# --- Data Processing / Export ---
+pandas>=1.5.0
+openpyxl>=3.0.0
+numpy>=1.20.0
+
+# --- Machine Learning / Image Classification ---
+torch>=2.0.0
+torchvision>=0.15.0
+timm>=0.9.0
+Pillow>=9.0.0
+tqdm>=4.60.0
+scikit-learn>=1.0.0
+PyMuPDF>=1.20.0

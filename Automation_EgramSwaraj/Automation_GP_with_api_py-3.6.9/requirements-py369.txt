@@ -1,0 +1,30 @@
+# ====================================================================
+# Automation_EgramSwaraj — Master Requirements for Python 3.6.9
+# ====================================================================
+# Version caps ensure 100% compatibility with Python 3.6.9 wheels.
+
+# --- HTTP / Scraping ---
+requests>=2.20.0
+beautifulsoup4>=4.9.0
+
+# --- Database ---
+mysql-connector-python<=8.0.28
+
+# --- API Server (FastAPI) ---
+fastapi<=0.68.2
+uvicorn<=0.16.0
+pydantic<=1.8.2
+
+# --- Data Processing / Export ---
+pandas<=1.1.5
+openpyxl>=3.0.0
+numpy<=1.19.5
+
+# --- Machine Learning / Image Classification ---
+torch<=1.10.2
+torchvision<=0.11.3
+timm<=0.4.12
+Pillow<=8.4.0
+tqdm>=4.60.0
+scikit-learn<=0.24.2
+PyMuPDF<=1.18.19
